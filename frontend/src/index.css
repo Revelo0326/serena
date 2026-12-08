@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* ==========================================
+   ESTILOS GENERALES DE SERENA
+========================================== */
+
+/* Variables globales */
+:root {
+    --serena-mint: #D5E9D9;
+    --serena-sage: #BFDCCF;
+    --serena-leaf-soft: #E5F1E9;
+    --serena-aqua-soft: #CDE7E8;
+    --serena-aqua: #B9DDE1;
+    --serena-sky-soft: #D9EAF2;
+    --serena-sky: #C7DCEB;
+    --serena-surface: #EFF6F4;
+    --serena-bg: #F7FAF7;
+    --serena-muted: #718E89;
+    --serena-ink: #243A37;
+
+    font-family: 'Inter', sans-serif;
+
+    color: var(--serena-ink);
+    background-color: var(--serena-bg);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+@layer base {
+    /* Reiniciar estilos del navegador */
+    *,
+    *::before,
+    *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Página completa */
+    html,
+    body,
+    #root {
+        width: 100%;
+        min-height: 100%;
+    }
+
+    /* Comportamiento general */
+    body {
+        min-width: 320px;
+        min-height: 100vh;
+        background-color: var(--serena-bg);
+        color: var(--serena-ink);
+    }
+
+    /* Elementos de formulario */
+    button,
+    input,
+    select,
+    textarea {
+        font: inherit;
+    }
+
+    /* Botones */
+    button {
+        cursor: pointer;
+    }
+
+    /* Enlaces */
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+}
